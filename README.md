@@ -1,25 +1,12 @@
 # Student Attendance Register
 
-A Python-based desktop application designed to manage student attendance using Tkinter and CSV file handling.
+A Python-based desktop application for managing student attendance using Tkinter and CSV file handling.
 
 ## Project Overview
 
-The Student Attendance Register helps teachers manage student records, mark daily attendance, calculate attendance percentages, and identify students with attendance below 75%.
+This project helps teachers manage student records, track daily attendance, calculate attendance percentages, and identify students with low attendance.
 
-This project was developed as a college minor project for Computer Science and Engineering.
-
-## Features
-
-- Add new students
-- Edit student details
-- Delete student records
-- Mark Present or Absent
-- Date-wise attendance tracking
-- Automatic attendance percentage calculation
-- Low attendance alert (below 75%)
-- Input validation and error handling
-- CSV-based data storage
-- User-friendly graphical interface
+![Main Dashboard](main-dashboard.png.png)
 
 ## Technologies Used
 
@@ -29,19 +16,56 @@ This project was developed as a college minor project for Computer Science and E
 - Visual Studio Code
 - Git & GitHub
 
+## Project Features
+
+### 1. Student Management
+
+- Add new students
+- Edit student details
+- Delete student records
+- View all registered students
+
+### 2. Mark Attendance
+
+Teachers can mark students as Present or Absent and maintain date-wise attendance records.
+
+![Mark Attendance](mark-attendance.png.png)
+
+### 3. Attendance Percentage
+
+The system automatically calculates the attendance percentage of each student.
+
+![Attendance Percentage](attendance-percentage.png.png)
+
+### 4. Low Attendance Alert
+
+Students with attendance below 75% are highlighted in red for easy identification.
+
+![Low Attendance Alert](low-attendance-alert.png.png)
+
+### 5. Input Validation
+
+The system displays error messages when required student details are missing.
+
+![Input Validation](input-validation.png.png)
+
+### 6. Data Storage
+
+Student details and attendance records are stored in CSV files.
+
 ## Project Structure
 
 | File | Description |
 |------|-------------|
-| app.py | Graphical user interface |
+| app.py | Graphical User Interface |
 | attendance.py | Attendance management logic |
 | student.csv | Student records |
-| attendance_log.csv | Daily attendance records |
+| attendance_log.csv | Attendance records |
 | README.md | Project documentation |
 
 ## How to Run
 
-1. Install Python on your computer.
+1. Install Python.
 2. Download or clone this repository.
 3. Open the project folder in VS Code.
 4. Open the terminal.
@@ -51,46 +75,23 @@ This project was developed as a college minor project for Computer Science and E
    python app.py
    ```
 
-## Project Screenshots
-
-### 1. Main Dashboard
-
-![Main Dashboard](main-dashboard.png.png)
-
-### 2. Mark Attendance
-
-![Mark Attendance](mark-attendance.png.png)
-
-### 3. Low Attendance Alert
-
-![Low Attendance Alert](low-attendance-alert.png.png)
-
-### 4. Attendance Percentage
-
-![Attendance Percentage](attendance-percentage.png.png)
-
-### 5. Input Validation
-
-![Input Validation](input-validation.png.png)
-
 ## Learning Outcomes
 
-- Python programming
-- Functions and modules
-- CSV file handling
-- GUI development using Tkinter
-- Conditional statements and loops
-- Data management
-- Problem-solving
+- Python Programming
+- Functions and Modules
+- CSV File Handling
+- GUI Development
+- Data Management
+- Problem Solving
 - Teamwork
 
 ## Future Improvements
 
-- SQL database integration
-- Teacher login and authentication
-- Attendance visualization
-- Automated notifications
-- Export attendance reports
+- SQL Database Integration
+- Teacher Login System
+- Attendance Visualization
+- Automated Notifications
+- Export Attendance Reports
 
 ## Project Type
 
@@ -98,15 +99,14 @@ College Minor Project
 
 Department of Computer Science and Engineering
 
-## Author
+## Contributor
 
 Abhay Rawat
 
 Aspiring Data Analyst | CSE Diploma Student
 
-GitHub: https://github.com/abhayrawat-data
-
-LinkedIn: https://www.linkedin.com/in/abhayrawat-data
+- GitHub: https://github.com/abhayrawat-data
+- LinkedIn: https://www.linkedin.com/in/abhayrawat-data
 
 ---
 
