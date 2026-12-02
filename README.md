@@ -56,3 +56,21 @@ This project helps teachers manage student attendance, calculate attendance perc
 ## Project Type
 
 College Minor Project - Computer Science and Engineering
+
+## Project Screenshots
+
+### 1. Main Dashboard
+![Main Dashboard](main-dashboard.png)
+
+### 2. Mark Attendance
+![Mark Attendance](mark-attendance.png)
+
+### 3. Low Attendance Alert
+![Low Attendance Alert](low-attendance-alert.png)
+
+### 4. Attendance Percentage
+![Attendance Percentage](attendance-percentage.png)
+
+### 5. Input Validation
+![Input Validation](input-validation.png)
+
